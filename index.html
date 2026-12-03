@@ -3,22 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0B0A08">
+<meta name="theme-color" content="#00493b">
 <title>CerradoSys | Sistemas e sites sob medida</title>
 <meta name="description" content="A CerradoSys cria sites e sistemas sob medida para empresas, clínicas e prefeituras do interior da Bahia. Fale direto com quem desenvolve.">
 <meta property="og:title" content="CerradoSys | Sistemas e sites sob medida">
 <meta property="og:description" content="Sites e sistemas sob medida para empresas, clínicas e prefeituras. Fale direto com quem desenvolve.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23C8A96E'/%3E%3Ctext x='32' y='45' font-family='Arial Black,Arial' font-size='36' font-weight='900' text-anchor='middle' fill='%230B0A08'%3EC%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230C6944'/%3E%3Ctext x='32' y='45' font-family='Arial Black,Arial' font-size='36' font-weight='900' text-anchor='middle' fill='%23FFFFFF'%3EC%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&display=swap">
 <style>
 :root{
-  --bg:#0B0A08; --panel:#14120E; --panel2:#1A1712; --line:#2A241A;
-  --gold:#C8A96E; --gold-hi:#DCC08A; --ink:#F2EDE3; --muted:#B4AA96; --faint:#8E8672;
-  --radius:8px;
+  --bg:#F6FEF9; --panel:#FFFFFF; --panel2:#EAF5EE; --line:#D3E2DB;
+  --gold:#D9B06B; --gold-hi:#C29B52; --ink:#032018; --muted:#445B54; --faint:#6B8378;
+  --green:#0C6944; --green-hi:#15915C; --green-deep:#00493B;
+  --radius:10px;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -27,39 +28,46 @@ h1,h2,.bebas{font-family:'Bebas Neue',sans-serif;font-weight:400;letter-spacing:
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
 .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.22em;color:var(--gold);text-transform:uppercase}
-.eyebrow::before{content:"";width:22px;height:2px;background:var(--gold);display:inline-block}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.22em;color:var(--green);text-transform:uppercase}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--green);display:inline-block}
 
 /* header */
-header{position:sticky;top:0;z-index:50;background:rgba(11,10,8,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
 .brand{display:flex;align-items:center;gap:10px}
-.brand .mark{width:34px;height:34px;border-radius:8px;background:var(--gold);color:#0B0A08;display:grid;place-items:center;font-family:'Bebas Neue';font-size:22px}
-.brand .name{font-family:'Bebas Neue';font-size:24px;letter-spacing:.12em}
+.brand .mark{width:36px;height:36px;border-radius:8px;object-fit:cover}
+.brand .name{font-family:'Bebas Neue';font-size:24px;letter-spacing:.12em;color:var(--green-deep)}
 .links{display:flex;gap:28px;font-size:14px;color:var(--muted)}
-.links a:hover{color:var(--gold-hi)}
+.links a:hover{color:var(--green)}
 .btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;padding:13px 22px;border-radius:var(--radius);border:1px solid transparent;transition:background .15s,border-color .15s,color .15s}
-.btn-gold{background:var(--gold);color:#0B0A08}
+.btn-gold{background:var(--gold);color:#032018}
 .btn-gold:hover{background:var(--gold-hi)}
-.btn-ghost{border-color:var(--line);color:var(--ink);background:transparent}
-.btn-ghost:hover{border-color:var(--gold);color:var(--gold-hi)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff;background:transparent}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
 .btn-sm{padding:9px 16px;font-size:14px}
 .btn svg{flex:none}
 
 /* hero */
-.hero{position:relative;padding:84px 0 64px;overflow:hidden}
-.hero .glow{position:absolute;top:-120px;right:-160px;width:640px;height:640px;background:radial-gradient(circle,rgba(200,169,110,.14) 0%,rgba(200,169,110,0) 62%);pointer-events:none}
+.hero{position:relative;padding:84px 0 64px;overflow:hidden;background:linear-gradient(135deg,var(--green-deep) 0%,var(--green) 100%);color:#fff}
+.hero .eyebrow{color:var(--gold)}
+.hero p.sub{color:rgba(255,255,255,.78)}
+.hero .checks{color:rgba(255,255,255,.82)}
+.hero .checks svg{color:var(--gold)}
+.hero .btn-ghost{border-color:rgba(255,255,255,.45);color:#fff}
+.hero .btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+.hero .tag{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25);color:#fff}
+.hero .glow{position:absolute;top:-120px;right:-160px;width:640px;height:640px;background:radial-gradient(circle,rgba(217,176,107,.22) 0%,rgba(217,176,107,0) 62%);pointer-events:none}
 .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;position:relative}
 .hero h1{font-size:88px;margin:18px 0 22px}
-.hero h1 .gold{color:var(--gold)}
-.hero p.sub{color:var(--muted);font-size:18px;max-width:46ch;margin-bottom:30px}
+.hero h1 .gold{color:#F2C777}
+.hero p.sub{color:rgba(255,255,255,.82);font-size:18px;max-width:46ch;margin-bottom:30px}
 .cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:26px}
-.checks{display:flex;gap:22px;flex-wrap:wrap;font-size:13.5px;color:var(--muted)}
+.checks{display:flex;gap:22px;flex-wrap:wrap;font-size:13.5px;color:rgba(255,255,255,.85)}
 .checks span{display:flex;align-items:center;gap:7px}
 .checks svg{color:var(--gold)}
 
 /* browser mock */
-.frame{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.frame{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45)}
 .frame .bar{display:flex;align-items:center;gap:8px;padding:11px 14px;border-bottom:1px solid var(--line);background:var(--panel2)}
 .frame .dot{width:10px;height:10px;border-radius:50%}
 .frame .url{flex:1;text-align:center;font-size:12px;color:var(--faint);font-family:'DM Sans'}
@@ -71,15 +79,15 @@ header{position:sticky;top:0;z-index:50;background:rgba(11,10,8,.92);backdrop-fi
 .row:last-child{margin-bottom:0}
 .row .t{font-weight:600;font-size:14px}
 .row .s{font-size:12.5px;color:var(--muted)}
-.row .v{font-family:'Bebas Neue';font-size:17px;color:var(--gold);white-space:nowrap}
-.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);border:1px solid var(--line);border-radius:999px;padding:5px 12px;background:var(--panel2)}
+.row .v{font-family:'Bebas Neue';font-size:17px;color:var(--green);white-space:nowrap}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--green-deep);border:1px solid #B8D4C6;border-radius:999px;padding:5px 12px;background:var(--panel)}
 
 /* stats */
 .stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .stats .grid{display:grid;grid-template-columns:repeat(4,1fr)}
 .stat{padding:30px 10px;text-align:center;border-left:1px solid var(--line)}
 .stat:first-child{border-left:none}
-.stat b{display:block;font-family:'Bebas Neue';font-size:38px;color:var(--gold);letter-spacing:.03em}
+.stat b{display:block;font-family:'Bebas Neue';font-size:38px;color:var(--green);letter-spacing:.03em}
 .stat span{font-size:11.5px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase}
 
 /* sections */
@@ -91,26 +99,32 @@ section{padding:88px 0}
 /* services */
 .svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .svc{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px}
-.svc .n{font-family:'Bebas Neue';color:var(--gold);font-size:20px;letter-spacing:.1em}
+.svc .n{font-family:'Bebas Neue';color:var(--green);font-size:20px;letter-spacing:.1em}
 .svc h3{font-size:18px;margin:12px 0 8px;font-weight:700}
 .svc p{font-size:14px;color:var(--muted)}
-.svc:hover{border-color:var(--gold)}
+.svc:hover{border-color:var(--green)}
 
 /* systems */
 .sys-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
 .sys{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:border-color .15s}
-.sys:hover{border-color:var(--gold)}
+.sys:hover{border-color:var(--green)}
 .sys .shot{aspect-ratio:16/10;overflow:hidden;border-bottom:1px solid var(--line)}
 .sys .shot img{width:100%;height:100%;object-fit:cover;object-position:top}
 .sys .info{padding:22px 24px 24px}
 .sys .info h3{font-family:'Bebas Neue';font-size:28px;letter-spacing:.05em;margin:10px 0 6px}
 .sys .info p{font-size:14.5px;color:var(--muted)}
+.sys.noshot{grid-column:1/-1;display:flex;align-items:center}
+.sys.noshot .info{padding:30px 28px}
+.soon-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+.soon{background:var(--panel);border:1px dashed var(--line);border-radius:12px;padding:22px 24px}
+.soon h3{font-family:'Bebas Neue';font-size:24px;letter-spacing:.05em;margin:10px 0 6px}
+.soon p{font-size:14px;color:var(--muted)}
 
 /* clients */
 .cli-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .cli{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px}
 .cli h3{font-size:17px;font-weight:700;margin-bottom:4px}
-.cli .seg{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.cli .seg{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--green);margin-bottom:10px}
 .cli p{font-size:14px;color:var(--muted)}
 
 /* about */
@@ -120,25 +134,27 @@ section{padding:88px 0}
 .about-grid p b{color:var(--ink)}
 
 /* final cta */
-.final{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center;padding:88px 24px;position:relative;overflow:hidden}
-.final .glow{position:absolute;left:50%;top:-260px;transform:translateX(-50%);width:720px;height:520px;background:radial-gradient(circle,rgba(200,169,110,.12) 0%,rgba(200,169,110,0) 65%);pointer-events:none}
+.final{background:linear-gradient(135deg,var(--green-deep) 0%,var(--green) 100%);color:#fff;text-align:center;padding:88px 24px;position:relative;overflow:hidden}
+.final .glow{position:absolute;left:50%;top:-260px;transform:translateX(-50%);width:720px;height:520px;background:radial-gradient(circle,rgba(217,176,107,.18) 0%,rgba(217,176,107,0) 65%);pointer-events:none}
 .final h2{font-size:64px;margin-bottom:14px;position:relative}
-.final h2 .gold{color:var(--gold)}
-.final p{color:var(--muted);margin-bottom:30px;position:relative}
+.final h2 .gold{color:#F2C777}
+.final p{color:rgba(255,255,255,.82);margin-bottom:30px;position:relative}
 .final .btn{position:relative}
 
 /* footer */
-footer{padding:40px 0}
+footer{padding:40px 0;background:var(--green-deep);color:rgba(255,255,255,.8)}
 .foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-.foot small{color:var(--faint);font-size:13px}
-.foot .flinks{display:flex;gap:22px;font-size:13.5px;color:var(--muted)}
-.foot .flinks a:hover{color:var(--gold-hi)}
+.foot small{color:rgba(255,255,255,.55);font-size:13px}
+.foot .flinks{display:flex;gap:22px;font-size:13.5px;color:rgba(255,255,255,.8)}
+.foot .flinks a:hover{color:#F2C777}
 
 @media (max-width:960px){
   .hero-grid,.about-grid{grid-template-columns:1fr;gap:40px}
   .hero h1{font-size:62px}
   .svc-grid{grid-template-columns:1fr 1fr}
   .sys-grid{grid-template-columns:1fr}
+  .soon-grid{grid-template-columns:1fr}
+  .sys.noshot{grid-column:auto}
   .cli-grid{grid-template-columns:1fr}
   .stats .grid{grid-template-columns:1fr 1fr}
   .stat:nth-child(3){border-left:none}
@@ -157,7 +173,7 @@ footer{padding:40px 0}
 <header>
   <div class="wrap nav">
     <a class="brand" href="#topo" aria-label="CerradoSys">
-      <span class="mark">C</span><span class="name">CERRADOSYS</span>
+      <img class="mark" src="img/logo-cacto.png" alt=""><span class="name">CERRADOSYS</span>
     </a>
     <nav class="links" aria-label="Navegação">
       <a href="#servicos">Serviços</a>
@@ -165,7 +181,7 @@ footer{padding:40px 0}
       <a href="#clientes">Clientes</a>
       <a href="#sobre">Sobre</a>
     </nav>
-    <a class="btn btn-gold btn-sm" href="https://wa.me/5563992194736?text=Ol%C3%A1!%20Vi%20o%20site%20da%20CerradoSys%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+    <a class="btn btn-gold btn-sm" href="https://wa.me/556392194736?text=Ol%C3%A1!%20Vi%20o%20site%20da%20CerradoSys%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.66.15-.2.3-.76.96-.93 1.15-.17.2-.34.22-.63.08-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.66-1.6-.9-2.19-.24-.57-.48-.5-.66-.5l-.57-.01c-.2 0-.52.07-.79.37-.27.3-1.03 1.01-1.03 2.47s1.06 2.86 1.2 3.06c.15.2 2.08 3.18 5.05 4.46.7.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.13h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24z"/></svg>
       Falar no WhatsApp
     </a>
@@ -182,7 +198,7 @@ footer{padding:40px 0}
         <h1>SUA EMPRESA ONLINE,<br><span class="gold">DO SEU JEITO.</span></h1>
         <p class="sub">A CerradoSys cria sites e sistemas sob medida para empresas, clínicas e prefeituras do interior da Bahia. Aqui você fala direto com quem desenvolve.</p>
         <div class="cta-row">
-          <a class="btn btn-gold" href="https://wa.me/5563992194736?text=Ol%C3%A1!%20Vi%20o%20site%20da%20CerradoSys%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento <span aria-hidden="true">→</span></a>
+          <a class="btn btn-gold" href="https://wa.me/556392194736?text=Ol%C3%A1!%20Vi%20o%20site%20da%20CerradoSys%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento <span aria-hidden="true">→</span></a>
           <a class="btn btn-ghost" href="#sistemas">Ver sistemas</a>
         </div>
         <div class="checks">
@@ -209,7 +225,7 @@ footer{padding:40px 0}
 
   <div class="stats">
     <div class="wrap grid">
-      <div class="stat"><b>6</b><span>Sistemas no ar</span></div>
+      <div class="stat"><b>5</b><span>Sistemas no ar</span></div>
       <div class="stat"><b>3</b><span>Clientes atendidos</span></div>
       <div class="stat"><b>100%</b><span>Sob medida</span></div>
       <div class="stat"><b>1 a 1</b><span>Suporte direto</span></div>
@@ -245,25 +261,25 @@ footer{padding:40px 0}
           <div class="info"><span class="tag">Saúde e segurança do trabalho</span><h3>PROTEÇÃO 360</h3><p>Gestão completa de SST: documentos ocupacionais, exames, treinamentos e portal do cliente.</p></div>
         </div>
         <div class="sys">
-          <div class="shot"><img src="img/g27.jpg" alt="Tela de acesso do sistema Gestão 27" loading="lazy"></div>
-          <div class="info"><span class="tag">Administração pública</span><h3>GESTÃO 27</h3><p>Gestão administrativa de unidade pública: documentos, escalas, frota e serviços internos.</p></div>
-        </div>
-        <div class="sys">
           <div class="shot"><img src="img/mob.jpg" alt="Tela de acesso do sistema Mob Brasil" loading="lazy"></div>
-          <div class="info"><span class="tag">Mobilidade urbana</span><h3>MOB BRASIL</h3><p>Portal e aplicativo para motoristas: cursos, débitos, notícias e relacionamento com a empresa.</p></div>
+          <div class="info"><span class="tag">Gestão de motoristas e cobranças</span><h3>MOB BRASIL</h3><p>Portal e aplicativo para motoristas: cursos, débitos, notícias e relacionamento com a empresa.</p></div>
         </div>
         <div class="sys">
-          <div class="shot"><img src="img/r10.jpg" alt="Portal de reservas do R10 Centro Esportivo" loading="lazy"></div>
-          <div class="info"><span class="tag">Esporte e lazer</span><h3>R10 QUADRAS</h3><p>Reserva de quadras online em poucos toques, sem cadastro complicado para o cliente.</p></div>
+          <div class="shot"><img src="img/barber.jpg" alt="Painel de agendamentos do BarberPro" loading="lazy"></div>
+          <div class="info"><span class="tag">Barbearias</span><h3>BARBERPRO</h3><p>Agenda online, comissões, caixa e confirmação automática no WhatsApp.</p></div>
         </div>
         <div class="sys">
-          <div class="shot"><img src="img/cnh.jpg" alt="Página inicial do Rota da CNH" loading="lazy"></div>
-          <div class="info"><span class="tag">Educação de trânsito</span><h3>ROTA DA CNH</h3><p>Estudo para habilitação com simulados, materiais explicativos e acompanhamento de evolução.</p></div>
+          <div class="shot"><img src="img/arena.jpg" alt="Portal de reservas do ArenaPro" loading="lazy"></div>
+          <div class="info"><span class="tag">Quadras e arenas esportivas</span><h3>ARENAPRO</h3><p>Reserva de quadras online em poucos toques, sem cadastro complicado para o cliente.</p></div>
         </div>
-        <div class="sys">
-          <div class="shot"><img src="img/barbearia.jpg" alt="Página do sistema de agendamento para barbearias" loading="lazy"></div>
-          <div class="info"><span class="tag">Beleza e serviços</span><h3>AGENDA PARA BARBEARIAS</h3><p>Agendamento online, comissões, caixa e confirmação automática no WhatsApp.</p></div>
+        <div class="sys noshot">
+          <div class="info"><span class="tag">Acompanhamento de obras</span><h3>OBRAS PRO</h3><p>Etapas, cronograma e evolução da obra em um painel simples, com fotos e financeiro organizados para o cliente acompanhar.</p></div>
         </div>
+      </div>
+      <div class="soon-grid">
+        <div class="soon"><span class="tag">Sob encomenda</span><h3>OFICINAPRO</h3><p>Oficinas mecânicas: ordens de serviço, orçamentos e histórico de cada veículo.</p></div>
+        <div class="soon"><span class="tag">Sob encomenda</span><h3>STUDIOPRO</h3><p>Salões de beleza: agenda, comissões e lembretes automáticos no WhatsApp.</p></div>
+        <div class="soon"><span class="tag">Sob encomenda</span><h3>FESTAPRO</h3><p>Salões de festa: reservas, calendário e contratos organizados em um só lugar.</p></div>
       </div>
     </div>
   </section>
@@ -290,7 +306,7 @@ footer{padding:40px 0}
         <h2>PEDRO CÉSAR, FUNDADOR</h2>
         <p><b>Desenvolvedor de sistemas em Luís Eduardo Magalhães, no oeste da Bahia.</b> Cada projeto é acompanhado de perto, do primeiro desenho ao suporte depois da entrega.</p>
         <p>Nada de falar com robô ou esperar semanas por resposta: você conversa direto com quem constrói o seu sistema.</p>
-        <a class="btn btn-gold" href="https://wa.me/5563992194736?text=Ol%C3%A1!%20Vi%20o%20site%20da%20CerradoSys%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Conversar com o Pedro</a>
+        <a class="btn btn-gold" href="https://wa.me/556392194736?text=Ol%C3%A1!%20Vi%20o%20site%20da%20CerradoSys%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Conversar com o Pedro</a>
       </div>
       <div class="frame">
         <div class="bar">
@@ -312,7 +328,7 @@ footer{padding:40px 0}
     <div class="glow"></div>
     <h2>TEM UMA IDEIA?<br><span class="gold">VAMOS COLOCAR NO AR.</span></h2>
     <p>Conte o que você precisa e receba uma resposta ainda hoje.</p>
-    <a class="btn btn-gold" href="https://wa.me/5563992194736?text=Ol%C3%A1!%20Vi%20o%20site%20da%20CerradoSys%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" style="font-size:17px;padding:16px 30px">
+    <a class="btn btn-gold" href="https://wa.me/556392194736?text=Ol%C3%A1!%20Vi%20o%20site%20da%20CerradoSys%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" style="font-size:17px;padding:16px 30px">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.66.15-.2.3-.76.96-.93 1.15-.17.2-.34.22-.63.08-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.66-1.6-.9-2.19-.24-.57-.48-.5-.66-.5l-.57-.01c-.2 0-.52.07-.79.37-.27.3-1.03 1.01-1.03 2.47s1.06 2.86 1.2 3.06c.15.2 2.08 3.18 5.05 4.46.7.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.13h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24z"/></svg>
       Chamar no WhatsApp
     </a>
@@ -327,7 +343,7 @@ footer{padding:40px 0}
       <a href="#servicos">Serviços</a>
       <a href="#sistemas">Sistemas</a>
       <a href="#clientes">Clientes</a>
-      <a href="https://wa.me/5563992194736" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://wa.me/556392194736" target="_blank" rel="noopener">WhatsApp</a>
     </div>
     <small>© <span id="ano">2026</span> CerradoSys · Luís Eduardo Magalhães, Bahia</small>
   </div>
