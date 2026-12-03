@@ -105,6 +105,12 @@ section{padding:88px 0}
 .sys .info{padding:22px 24px 24px}
 .sys .info h3{font-family:'Bebas Neue';font-size:28px;letter-spacing:.05em;margin:10px 0 6px}
 .sys .info p{font-size:14.5px;color:var(--muted)}
+.sys.noshot{grid-column:1/-1;display:flex;align-items:center}
+.sys.noshot .info{padding:30px 28px}
+.soon-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+.soon{background:var(--panel);border:1px dashed var(--line);border-radius:12px;padding:22px 24px}
+.soon h3{font-family:'Bebas Neue';font-size:24px;letter-spacing:.05em;margin:10px 0 6px}
+.soon p{font-size:14px;color:var(--muted)}
 
 /* clients */
 .cli-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
@@ -139,6 +145,8 @@ footer{padding:40px 0}
   .hero h1{font-size:62px}
   .svc-grid{grid-template-columns:1fr 1fr}
   .sys-grid{grid-template-columns:1fr}
+  .soon-grid{grid-template-columns:1fr}
+  .sys.noshot{grid-column:auto}
   .cli-grid{grid-template-columns:1fr}
   .stats .grid{grid-template-columns:1fr 1fr}
   .stat:nth-child(3){border-left:none}
@@ -165,7 +173,7 @@ footer{padding:40px 0}
       <a href="#clientes">Clientes</a>
       <a href="#sobre">Sobre</a>
     </nav>
-    <a class="btn btn-gold btn-sm" href="https://wa.me/5563992194736?text=Ol%C3%A1!%20Vi%20o%20site%20da%20CerradoSys%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+    <a class="btn btn-gold btn-sm" href="https://wa.me/556392194736?text=Ol%C3%A1!%20Vi%20o%20site%20da%20CerradoSys%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.66.15-.2.3-.76.96-.93 1.15-.17.2-.34.22-.63.08-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.66-1.6-.9-2.19-.24-.57-.48-.5-.66-.5l-.57-.01c-.2 0-.52.07-.79.37-.27.3-1.03 1.01-1.03 2.47s1.06 2.86 1.2 3.06c.15.2 2.08 3.18 5.05 4.46.7.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.13h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24z"/></svg>
       Falar no WhatsApp
     </a>
@@ -182,7 +190,7 @@ footer{padding:40px 0}
         <h1>SUA EMPRESA ONLINE,<br><span class="gold">DO SEU JEITO.</span></h1>
         <p class="sub">A CerradoSys cria sites e sistemas sob medida para empresas, clínicas e prefeituras do interior da Bahia. Aqui você fala direto com quem desenvolve.</p>
         <div class="cta-row">
-          <a class="btn btn-gold" href="https://wa.me/5563992194736?text=Ol%C3%A1!%20Vi%20o%20site%20da%20CerradoSys%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento <span aria-hidden="true">→</span></a>
+          <a class="btn btn-gold" href="https://wa.me/556392194736?text=Ol%C3%A1!%20Vi%20o%20site%20da%20CerradoSys%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento <span aria-hidden="true">→</span></a>
           <a class="btn btn-ghost" href="#sistemas">Ver sistemas</a>
         </div>
         <div class="checks">
@@ -209,7 +217,7 @@ footer{padding:40px 0}
 
   <div class="stats">
     <div class="wrap grid">
-      <div class="stat"><b>6</b><span>Sistemas no ar</span></div>
+      <div class="stat"><b>5</b><span>Sistemas no ar</span></div>
       <div class="stat"><b>3</b><span>Clientes atendidos</span></div>
       <div class="stat"><b>100%</b><span>Sob medida</span></div>
       <div class="stat"><b>1 a 1</b><span>Suporte direto</span></div>
@@ -245,25 +253,25 @@ footer{padding:40px 0}
           <div class="info"><span class="tag">Saúde e segurança do trabalho</span><h3>PROTEÇÃO 360</h3><p>Gestão completa de SST: documentos ocupacionais, exames, treinamentos e portal do cliente.</p></div>
         </div>
         <div class="sys">
-          <div class="shot"><img src="img/g27.jpg" alt="Tela de acesso do sistema Gestão 27" loading="lazy"></div>
-          <div class="info"><span class="tag">Administração pública</span><h3>GESTÃO 27</h3><p>Gestão administrativa de unidade pública: documentos, escalas, frota e serviços internos.</p></div>
-        </div>
-        <div class="sys">
           <div class="shot"><img src="img/mob.jpg" alt="Tela de acesso do sistema Mob Brasil" loading="lazy"></div>
-          <div class="info"><span class="tag">Mobilidade urbana</span><h3>MOB BRASIL</h3><p>Portal e aplicativo para motoristas: cursos, débitos, notícias e relacionamento com a empresa.</p></div>
+          <div class="info"><span class="tag">Gestão de motoristas e cobranças</span><h3>MOB BRASIL</h3><p>Portal e aplicativo para motoristas: cursos, débitos, notícias e relacionamento com a empresa.</p></div>
         </div>
         <div class="sys">
-          <div class="shot"><img src="img/r10.jpg" alt="Portal de reservas do R10 Centro Esportivo" loading="lazy"></div>
-          <div class="info"><span class="tag">Esporte e lazer</span><h3>R10 QUADRAS</h3><p>Reserva de quadras online em poucos toques, sem cadastro complicado para o cliente.</p></div>
+          <div class="shot"><img src="img/barber.jpg" alt="Painel de agendamentos do BarberPro" loading="lazy"></div>
+          <div class="info"><span class="tag">Barbearias</span><h3>BARBERPRO</h3><p>Agenda online, comissões, caixa e confirmação automática no WhatsApp.</p></div>
         </div>
         <div class="sys">
-          <div class="shot"><img src="img/cnh.jpg" alt="Página inicial do Rota da CNH" loading="lazy"></div>
-          <div class="info"><span class="tag">Educação de trânsito</span><h3>ROTA DA CNH</h3><p>Estudo para habilitação com simulados, materiais explicativos e acompanhamento de evolução.</p></div>
+          <div class="shot"><img src="img/arena.jpg" alt="Portal de reservas do ArenaPro" loading="lazy"></div>
+          <div class="info"><span class="tag">Quadras e arenas esportivas</span><h3>ARENAPRO</h3><p>Reserva de quadras online em poucos toques, sem cadastro complicado para o cliente.</p></div>
         </div>
-        <div class="sys">
-          <div class="shot"><img src="img/barbearia.jpg" alt="Página do sistema de agendamento para barbearias" loading="lazy"></div>
-          <div class="info"><span class="tag">Beleza e serviços</span><h3>AGENDA PARA BARBEARIAS</h3><p>Agendamento online, comissões, caixa e confirmação automática no WhatsApp.</p></div>
+        <div class="sys noshot">
+          <div class="info"><span class="tag">Acompanhamento de obras</span><h3>OBRAS PRO</h3><p>Etapas, cronograma e evolução da obra em um painel simples, com fotos e financeiro organizados para o cliente acompanhar.</p></div>
         </div>
+      </div>
+      <div class="soon-grid">
+        <div class="soon"><span class="tag">Sob encomenda</span><h3>OFICINAPRO</h3><p>Oficinas mecânicas: ordens de serviço, orçamentos e histórico de cada veículo.</p></div>
+        <div class="soon"><span class="tag">Sob encomenda</span><h3>STUDIOPRO</h3><p>Salões de beleza: agenda, comissões e lembretes automáticos no WhatsApp.</p></div>
+        <div class="soon"><span class="tag">Sob encomenda</span><h3>FESTAPRO</h3><p>Salões de festa: reservas, calendário e contratos organizados em um só lugar.</p></div>
       </div>
     </div>
   </section>
@@ -290,7 +298,7 @@ footer{padding:40px 0}
         <h2>PEDRO CÉSAR, FUNDADOR</h2>
         <p><b>Desenvolvedor de sistemas em Luís Eduardo Magalhães, no oeste da Bahia.</b> Cada projeto é acompanhado de perto, do primeiro desenho ao suporte depois da entrega.</p>
         <p>Nada de falar com robô ou esperar semanas por resposta: você conversa direto com quem constrói o seu sistema.</p>
-        <a class="btn btn-gold" href="https://wa.me/5563992194736?text=Ol%C3%A1!%20Vi%20o%20site%20da%20CerradoSys%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Conversar com o Pedro</a>
+        <a class="btn btn-gold" href="https://wa.me/556392194736?text=Ol%C3%A1!%20Vi%20o%20site%20da%20CerradoSys%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Conversar com o Pedro</a>
       </div>
       <div class="frame">
         <div class="bar">
@@ -312,7 +320,7 @@ footer{padding:40px 0}
     <div class="glow"></div>
     <h2>TEM UMA IDEIA?<br><span class="gold">VAMOS COLOCAR NO AR.</span></h2>
     <p>Conte o que você precisa e receba uma resposta ainda hoje.</p>
-    <a class="btn btn-gold" href="https://wa.me/5563992194736?text=Ol%C3%A1!%20Vi%20o%20site%20da%20CerradoSys%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" style="font-size:17px;padding:16px 30px">
+    <a class="btn btn-gold" href="https://wa.me/556392194736?text=Ol%C3%A1!%20Vi%20o%20site%20da%20CerradoSys%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" style="font-size:17px;padding:16px 30px">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.66.15-.2.3-.76.96-.93 1.15-.17.2-.34.22-.63.08-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.66-1.6-.9-2.19-.24-.57-.48-.5-.66-.5l-.57-.01c-.2 0-.52.07-.79.37-.27.3-1.03 1.01-1.03 2.47s1.06 2.86 1.2 3.06c.15.2 2.08 3.18 5.05 4.46.7.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.13h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24z"/></svg>
       Chamar no WhatsApp
     </a>
@@ -327,7 +335,7 @@ footer{padding:40px 0}
       <a href="#servicos">Serviços</a>
       <a href="#sistemas">Sistemas</a>
       <a href="#clientes">Clientes</a>
-      <a href="https://wa.me/5563992194736" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://wa.me/556392194736" target="_blank" rel="noopener">WhatsApp</a>
     </div>
     <small>© <span id="ano">2026</span> CerradoSys · Luís Eduardo Magalhães, Bahia</small>
   </div>
